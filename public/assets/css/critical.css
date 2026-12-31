@@ -1,0 +1,31 @@
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:300 900;font-display:swap;src:url("../fonts/montserrat-latin.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:300 900;font-display:swap;src:url("../fonts/montserrat-rupee.woff2") format("woff2");unicode-range:U+20B9;}
+
+/* Jetking Maninagar LP v5, new concept. Design language from the GrowthTrack pitch creatives:
+   Jetking red #c7161c, slate, white; Montserrat caps headlines; shield shapes; diagonal photo band;
+   buttons square on the left and round on the right. */
+
+:root{
+  --red:#c7161c; --red-d:#a50d13; --red-deep:#881318; --red-50:#fef3f2; --red-100:#fee4e2; --red-200:#fecdca; --red-on-dark:#ffb3b0;
+  /* text and the softer dark tone, both from jetking.com */
+  --ink:#1d2939; --ink-3:#344054; --mute:#5f6b7d; --mute-2:#667085; --slate:#344054; --slate-2:#475467;
+  --line:#e4e7ec; --paper:#f1f3f7; --white:#fff;
+  --font:"Montserrat",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --shield:0 0 50% 50% / 0 0 30% 30%;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font:400 16px/1.6 var(--font);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+h1,h2,h3,h4,p,ul,ol,figure,blockquote{margin:0}
+ul,ol{padding:0;list-style:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.red{color:var(--red)}
+.nw{white-space:nowrap}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+
